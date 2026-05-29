@@ -1,0 +1,8 @@
+print("I am going to tell you my daily routine.")
+print("I wake up at 6:30AM.")
+print("I have breakfast right after i brush my teeth.")
+print("I get ready to go on my school bus at 8:25 AM.")
+print("I come back home at 4:00PM.")
+print("I shower and do my homework after I come back home.")
+print("I have dinner at 6:30PM.")
+print("I go to bed at 9:00 PM.")
